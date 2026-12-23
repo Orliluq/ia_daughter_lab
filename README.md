@@ -1,6 +1,6 @@
 # 🦙 AI Daughter Lab
 
-## Los agentes se casaron. Yo me fui a Google Colab. 💍🤖
+## Los agentes se casaron y yo me fui a Google Colab... 💍🤖
 
 **Un laboratorio educativo de Machine Learning para explorar cómo los datos de entrenamiento influyen en los patrones que aprende un pequeño modelo de lenguaje.**
 
