@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Training logs
+logs/
+*.log
+
+# Environment
+.env
+venv/
+.venv/
+
+# Temporary files
+.DS_Store
+*.tmp
